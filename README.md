@@ -1,9 +1,9 @@
-# CyHelp Starter Code
+# CyHelp 
 
-This is the Starter Code for CyHelp!
+This is a chatbot that explains cybersecurity concepts.
 
 ### Project Requirements
-Your project should:
+Project includes:
 - Create print statements using string concatenation.
 - Use input() and escape keys to format text for readability.
 - Use variables to store user input.
@@ -13,17 +13,13 @@ Your project should:
 - Use a break statement to end the while-loop when the user types in "none".
 - Define and describe Cybersecurity, the CIA Triad, and its principles.
 
-###  Attributions
-*If you used any code, stories, or poems from another person or group of people, tell us about it here. Make sure it is in the public domain, has a license that allows you to use it, or is one of your own. 
-- Add here if applicable
-
 ---
 
 ## File Overview
 
 ### ← README.md
 
-README.md file give you more documentation and information about a program. They are super helpful for describing what a program should do, any issues you've encountered, changes you want to make, and more. 
+README.md file gives documentation and information about the program. They are super helpful for describing what a program should do, any issues encountered, changes to make, and more. 
 
 ### ← main.py
-This is where you will write your main program.
+This is the main program.
